@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <meta name="theme-color" content="#096653" />
+    <meta name="theme-color" content="#f2f2f7" />
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"
@@ -20,7 +20,7 @@
         --sub: #647875;
         --mut: #778987;
         --line: #e4ebe9;
-        --accent: #087861;
+        --accent: #007aff;
         --tint: #e3f5ee;
         --soft: #f3f7f6;
         --orange: #e9a14a;
@@ -227,8 +227,8 @@
       }
       .btn.primary {
         color: white;
-        background: #087861;
-        border-color: #087861;
+        background: #007aff;
+        border-color: #007aff;
         box-shadow: 0 2px 3px #00594913;
       }
       .primary:hover {
@@ -1390,6 +1390,1252 @@
           padding-inline: 5px;
         }
       }
+      /* iOS 风格的分组列表，正文区域独立滚动。 */
+      :root {
+        --bg: #f2f2f7;
+        --panel: #fff;
+        --ink: #151519;
+        --sub: #686872;
+        --mut: #92929b;
+        --line: #e5e5ea;
+        --accent: #006de2;
+        --tint: #eaf3ff;
+        --soft: #ededf2;
+        --orange: #ff9f0a;
+        --ochre: #aa5700;
+        --sand: #fff3de;
+        --bad: #c9342c;
+        --sky: #eeedff;
+        --blue: #5754cf;
+        --track: #eeeef3;
+        --switch: #e3e3e9;
+        --active: #fff;
+        --up: #168053;
+        --sea: #007aff;
+        --r: 18px;
+        --hair: 0.5px;
+      }
+      :root.dark {
+        --bg: #000;
+        --panel: #1c1c1e;
+        --ink: #f5f5f7;
+        --sub: #b1b1b9;
+        --mut: #95959f;
+        --line: #38383a;
+        --accent: #52a8ff;
+        --tint: #0e3053;
+        --soft: #2c2c2e;
+        --ochre: #ffb14e;
+        --sand: #402d17;
+        --bad: #ff6961;
+        --sky: #282747;
+        --blue: #b6adff;
+        --track: #38383a;
+        --switch: #2c2c2e;
+        --active: #575759;
+        --up: #4ad68c;
+        --sea: #0a84ff;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+        overscroll-behavior: none;
+        overflow-x: clip;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial,
+          "Microsoft Yahei", sans-serif;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body,
+      main,
+      header,
+      nav,
+      .row,
+      .split,
+      .headline > *,
+      .stack > *,
+      .form > *,
+      .line > *,
+      .listbtn > *,
+      .split > *,
+      .details,
+      .kv > *,
+      .body,
+      .modal,
+      .stockrow > div {
+        min-width: 0;
+      }
+      .pos {
+        color: var(--up);
+      }
+      .btn.primary {
+        background: #0073ee;
+        border: 0;
+        box-shadow: none;
+      }
+      .btn,
+      .month {
+        border-radius: 13px;
+      }
+      .btn:active,
+      .icon:active,
+      .month button:active,
+      .batchRow:active,
+      .productTotal:active,
+      .readerBack:active,
+      .readerEdit:active {
+        opacity: 0.62;
+      }
+      button:focus-visible,
+      [tabindex]:focus-visible {
+        outline-color: var(--accent);
+      }
+      header {
+        border-color: var(--line);
+      }
+      .brand {
+        letter-spacing: -0.25px;
+      }
+      .link {
+        font-weight: 500;
+      }
+      .btn:not(.primary, .danger) {
+        color: var(--accent);
+      }
+      .big,
+      .donut b {
+        font-family: inherit;
+        font-weight: 650;
+      }
+      .panel,
+      .metric {
+        border: 0;
+        box-shadow: none;
+      }
+      .hero {
+        background: linear-gradient(125deg, #075fce, #0082ff);
+      }
+      .hero small,
+      .hero label {
+        color: #ffffffed;
+      }
+      .hero .land {
+        opacity: 0.72;
+      }
+      .segment {
+        background: var(--switch);
+        padding: 3px;
+        gap: 0;
+      }
+      .segment button {
+        color: var(--ink);
+        font-weight: 500;
+        min-height: 32px;
+      }
+      .segment button.on {
+        background: var(--active);
+        color: var(--ink);
+        box-shadow:
+          0 1px 4px #0002,
+          0 0 0 0.5px #00000008;
+        font-weight: 600;
+      }
+      .segment button:focus {
+        z-index: 1;
+      }
+      .field {
+        background: var(--soft);
+        border: 0;
+      }
+      .field input {
+        appearance: none;
+        -webkit-appearance: none;
+      }
+      .field input::placeholder {
+        color: var(--sub);
+      }
+      .field:focus-within {
+        box-shadow: 0 0 0 1px var(--accent);
+      }
+      .dot {
+        background: var(--sea);
+        border-radius: 50%;
+        width: 8px;
+        height: 8px;
+      }
+      .bar i {
+        background: var(--sea);
+      }
+      .rank .split,
+      .legend {
+        font-size: 14px;
+      }
+      .tip {
+        background: #222228;
+      }
+      .form input,
+      .form select,
+      .line select,
+      .line input,
+      .form label,
+      .stockrow,
+      .listbtn,
+      .kv,
+      .split h2,
+      .split h3,
+      .reader,
+      .readLine strong,
+      .step {
+        overflow-wrap: anywhere;
+      }
+      input[type="date"],
+      input[type="month"] {
+        appearance: none;
+        -webkit-appearance: none;
+        display: block;
+        min-width: 0;
+        max-width: 100%;
+        text-align: left;
+      }
+      input::-webkit-date-and-time-value {
+        text-align: left;
+      }
+      .body {
+        overflow-y: auto;
+        overflow-x: hidden;
+        overflow-anchor: none;
+      }
+      .modal > .split,
+      .foot {
+        flex-shrink: 0;
+      }
+      dialog {
+        overscroll-behavior: none;
+        overflow: hidden;
+      }
+      dialog::backdrop {
+        background: #0005;
+      }
+      dialog + dialog::backdrop {
+        background: #0003;
+      }
+      dialog .icon[data-a="close"] {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: var(--soft);
+        color: var(--sub);
+        position: relative;
+      }
+      dialog .icon[data-a="close"]::after {
+        position: absolute;
+        content: "";
+        inset: -4px;
+      }
+      #toast {
+        background: #242428;
+        color: #fff;
+      }
+      #toast .link {
+        color: #9ed1ff;
+      }
+      .insetList,
+      .monthGroup,
+      .detailTotals,
+      .readGroup {
+        border-radius: var(--r);
+        background: var(--panel);
+        min-width: 0;
+      }
+      .insetList {
+        overflow: hidden;
+      }
+      .badge {
+        font-weight: 500;
+        line-height: 1.55;
+        padding: 1px 6px;
+      }
+      .ledger {
+        display: grid;
+        grid-template-columns: minmax(260px, 1fr) minmax(0, 2.1fr);
+        gap: 13px 20px;
+        align-items: start;
+      }
+      .monthGroup {
+        grid-row: 1/3;
+        padding: 12px 18px 17px;
+      }
+      .calRow {
+        margin: -4px -8px 12px 0;
+        padding-bottom: 5px;
+        border-bottom: var(--hair) solid var(--line);
+      }
+      .calRow > button {
+        font-size: 18px;
+        font-weight: 650;
+        gap: 5px;
+        min-height: 44px;
+        letter-spacing: -0.25px;
+      }
+      .calRow > button svg {
+        transform: rotate(90deg);
+        color: var(--accent);
+        stroke-width: 2.5;
+      }
+      .calRow div {
+        display: flex;
+        gap: 2px;
+      }
+      .calRow div button {
+        height: 44px;
+        width: 44px;
+        color: var(--accent);
+      }
+      .calRow div svg {
+        width: 22px;
+        height: 22px;
+        stroke-width: 2.2;
+      }
+      .logNumbers {
+        display: grid;
+        grid-template-columns: 0.8fr 1.1fr 1.1fr;
+        align-items: start;
+        gap: 5px;
+        text-align: left;
+        width: 100%;
+        font-size: 13px;
+        color: var(--sub);
+        white-space: normal;
+      }
+      .logNumbers span {
+        min-width: 0;
+      }
+      .logNumbers strong {
+        display: block;
+        font-size: clamp(18px, 1.63vw, 22px);
+        letter-spacing: -0.6px;
+        color: var(--ink);
+        font-weight: 620;
+        line-height: 1.4;
+        margin-top: 4px;
+        overflow-wrap: anywhere;
+      }
+      .logNumbers strong.pos {
+        color: var(--up);
+      }
+      .quantityTrack {
+        height: 7px;
+        border-radius: 9px;
+        display: flex;
+        margin: 17px 0 10px;
+        overflow: hidden;
+        background: var(--track);
+      }
+      .quantityTrack i {
+        background: var(--sea);
+        display: block;
+        height: 100%;
+      }
+      .quantityTrack i + i {
+        background: var(--orange);
+      }
+      .channelKey {
+        color: var(--sub);
+        font-size: 13px;
+      }
+      .channelKey b {
+        color: var(--ink);
+        font-weight: 530;
+        margin-left: 3px;
+      }
+      .logTools,
+      #logSearch,
+      .ledger #records {
+        grid-column: 2;
+      }
+      .logTools {
+        gap: 12px;
+      }
+      #logSwitch {
+        flex: 1;
+        min-width: 0;
+      }
+      #logSwitch button {
+        flex: 1;
+        font-size: 14px;
+        height: 33px;
+      }
+      .logTools .icon {
+        color: var(--accent);
+        border-radius: 50%;
+        height: 40px;
+        width: 40px;
+        background: var(--panel);
+        position: relative;
+        flex-shrink: 0;
+      }
+      .logTools .icon::before {
+        content: "";
+        position: absolute;
+        inset: -2px;
+      }
+      .logTools .icon svg {
+        width: 21px;
+        height: 21px;
+      }
+      #logSearch .field {
+        background: var(--panel);
+        max-width: none;
+      }
+      .batchRow,
+      .productTotal {
+        width: 100%;
+        display: grid;
+        position: relative;
+        align-items: center;
+        gap: 12px;
+        grid-template-columns: auto minmax(0, 1fr) auto 15px;
+        white-space: normal;
+        text-align: left;
+        padding: 16px 18px;
+        min-height: 79px;
+        letter-spacing: -0.1px;
+      }
+      .batchRow + .batchRow::before,
+      .productTotal + .productTotal::before {
+        position: absolute;
+        content: "";
+        height: var(--hair);
+        top: 0;
+        left: 74px;
+        right: 0;
+        background: var(--line);
+      }
+      .batchRow > svg,
+      .productTotal > svg {
+        color: #b7b7bf;
+        stroke-width: 2.6;
+      }
+      .dateTile {
+        width: 44px;
+        height: 48px;
+        background: var(--soft);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        line-height: 1.13;
+        gap: 1px;
+        font-size: 12px;
+        color: var(--sub);
+      }
+      .dateTile small {
+        font-weight: 600;
+        color: var(--accent);
+        font-size: 11px;
+      }
+      .dateTile b {
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 20px;
+        letter-spacing: -0.55px;
+      }
+      .batchBody,
+      .numCol {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        min-width: 0;
+      }
+      .batchTitle {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .batchTitle strong,
+      .batchBody > small {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        min-width: 0;
+      }
+      .batchTitle strong,
+      .numCol b,
+      .productTotal strong,
+      .productTotal b {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      .batchBody > small,
+      .numCol small,
+      .productTotal small {
+        font-size: 13px;
+        letter-spacing: -0.1px;
+      }
+      .numCol {
+        text-align: right;
+        max-width: 145px;
+        overflow-wrap: anywhere;
+      }
+      .productTotal {
+        grid-template-columns: minmax(0, 1fr) 16px;
+        gap: 7px 12px;
+      }
+      .productTotal > .split,
+      .productTotal .quantityTrack {
+        grid-column: 1;
+      }
+      .productTotal > .split b {
+        flex-shrink: 0;
+      }
+      .productTotal > .split strong {
+        overflow-wrap: anywhere;
+      }
+      .productTotal .quantityTrack {
+        height: 5px;
+        margin: 0;
+      }
+      .productTotal svg {
+        grid-column: 2;
+        grid-row: 1/4;
+      }
+      .productTotal + .productTotal::before {
+        left: 16px;
+      }
+      .batches .batchRow {
+        padding-inline: 0;
+      }
+      .batches .batchRow + .batchRow::before {
+        left: 56px;
+      }
+      @media (hover: hover) {
+        .batchRow:hover,
+        .productTotal:hover {
+          background: var(--soft);
+        }
+        .logNumbers:hover {
+          opacity: 0.8;
+        }
+      }
+      .reader {
+        background: var(--bg);
+      }
+      .reader .modal > .split {
+        padding: 9px 15px;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: 4px;
+        border: 0;
+      }
+      .reader .modal > .split h2 {
+        font-size: 17px;
+        font-weight: 600;
+        text-align: center;
+      }
+      .readerBack,
+      .readerEdit {
+        min-height: 44px;
+        min-width: 44px;
+        font-size: 17px;
+        color: var(--accent);
+        gap: 1px;
+      }
+      .readerBack {
+        justify-self: start;
+        margin-left: -6px;
+      }
+      .readerBack svg {
+        stroke-width: 2.5;
+      }
+      .readerEdit {
+        justify-self: end;
+        font-weight: 550;
+      }
+      .detailHead {
+        margin: 0 3px 14px;
+        overflow-wrap: anywhere;
+      }
+      .detailHead h2 {
+        font-size: 25px;
+        letter-spacing: -0.5px;
+        margin-top: 3px;
+      }
+      .detailTotals {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 16px;
+        color: var(--sub);
+        font-size: 13px;
+      }
+      .detailTotals span + span {
+        padding-left: 17px;
+        border-left: var(--hair) solid var(--line);
+      }
+      .detailTotals b {
+        display: block;
+        font-size: 20px;
+        color: var(--ink);
+        letter-spacing: -0.55px;
+        margin-top: 3px;
+      }
+      .sectionLabel {
+        color: var(--sub);
+        margin: 21px 0 7px 13px;
+        font-size: 13px;
+      }
+      .readGroup {
+        padding: 0 16px;
+      }
+      .readGroup .kv {
+        font-size: 15px;
+        padding: 14px 0;
+      }
+      .readLine {
+        padding: 14px 0;
+      }
+      .readLine + .readLine {
+        border-top: var(--hair) solid var(--line);
+      }
+      .readLine .split {
+        align-items: baseline;
+        gap: 8px;
+      }
+      .readLine .split:first-child {
+        font-size: 16px;
+      }
+      .readLine .sub {
+        margin-top: 4px;
+        font-size: 14px;
+      }
+      .readLine strong,
+      .readLine b {
+        font-weight: 580;
+      }
+      .readLine b {
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .reader .note {
+        margin: 10px 8px 0;
+        font-size: 13px;
+      }
+      @media (min-width: 761px) and (max-width: 1130px) {
+        .ledger {
+          grid-template-columns: 315px minmax(0, 1fr);
+        }
+        .logNumbers {
+          font-size: 12px;
+        }
+        .logNumbers strong {
+          font-size: 18px;
+        }
+        .monthGroup {
+          padding-inline: 14px;
+        }
+      }
+      @media (max-width: 760px) {
+        html,
+        body {
+          width: 100%;
+          height: 100%;
+          overflow: hidden;
+        }
+        body {
+          display: grid;
+          grid-template-rows: auto minmax(0, 1fr) auto;
+          grid-template-columns: minmax(0, 1fr);
+          height: 100vh;
+          height: 100dvh;
+        }
+        .wrap {
+          width: 100%;
+        }
+        header {
+          position: static;
+          background: var(--bg);
+          border: 0;
+          padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right)) 0
+            max(16px, env(safe-area-inset-left));
+        }
+        .top {
+          height: 48px;
+        }
+        .top .brand {
+          font-size: 16px;
+          font-weight: 600;
+          gap: 7px;
+        }
+        .brand > svg {
+          width: 26px;
+          height: 26px;
+        }
+        .top .tools {
+          gap: 1px;
+          margin-right: -6px;
+          flex-wrap: nowrap;
+        }
+        .top .tools button {
+          height: 44px;
+          min-width: 44px;
+          padding: 0 6px;
+          color: var(--accent);
+          font-weight: 500;
+          font-size: 15px;
+          background: none;
+        }
+        .top .tools .saved {
+          display: none;
+        }
+        .top .tools svg {
+          width: 20px;
+          height: 20px;
+        }
+        .top .tools .btn svg {
+          display: none;
+        }
+        main.wrap {
+          margin: 0;
+          min-height: 0;
+          overflow-y: auto;
+          overflow-x: hidden;
+          overscroll-behavior: contain;
+          overflow-anchor: none;
+          scroll-padding-block: 16px;
+          touch-action: pan-y pinch-zoom;
+          padding: 0 max(16px, env(safe-area-inset-right)) 24px max(16px, env(safe-area-inset-left));
+        }
+        body:has(dialog[open]) main {
+          overflow: hidden;
+        }
+        nav {
+          position: static;
+          grid-row: 3;
+          display: grid;
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          width: 100%;
+          height: calc(61px + env(safe-area-inset-bottom, 0px));
+          padding: 0 4px env(safe-area-inset-bottom, 0px);
+          background: var(--panel);
+          border-top: var(--hair) solid var(--line);
+          box-shadow: none;
+        }
+        nav button {
+          width: 100%;
+          gap: 3px;
+          font-weight: 500;
+          font-size: 11px;
+          color: var(--sub);
+        }
+        nav button svg {
+          width: 23px;
+          height: 23px;
+          stroke-width: 1.7;
+        }
+        nav .on svg {
+          stroke-width: 2.15;
+        }
+        nav button.on {
+          font-weight: 600;
+        }
+        .headline {
+          margin: 6px 0 14px;
+          align-items: center;
+          display: flex;
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+        .headline > .row {
+          width: auto;
+          flex: 1;
+          gap: 10px;
+        }
+        .headline > .tools {
+          flex: none;
+        }
+        h1 {
+          font-size: 30px;
+          letter-spacing: -1px;
+          line-height: 1.4;
+          font-weight: 725;
+          white-space: nowrap;
+        }
+        h2 {
+          font-size: 18px;
+        }
+        .headline .tools .btn {
+          border: 0;
+          gap: 3px;
+          font-size: 15px;
+          font-weight: 550;
+          border-radius: 22px;
+          padding-inline: 14px;
+          height: 39px;
+          position: relative;
+        }
+        .headline .tools .btn::after {
+          content: "";
+          position: absolute;
+          inset: -3px 0;
+        }
+        .headline.hasMonth {
+          display: grid;
+          grid-template-columns: 1fr auto;
+          gap: 10px 4px;
+        }
+        .headline.hasMonth > .row {
+          display: contents;
+        }
+        .headline.hasMonth .tools {
+          grid-row: 1;
+          grid-column: 2;
+        }
+        .headline.hasMonth .month {
+          grid-column: 1/-1;
+          grid-row: 2;
+          justify-content: space-between;
+          width: 100%;
+          height: 44px;
+          padding: 0 6px;
+          border: none;
+          font-size: 16px;
+        }
+        .month button,
+        .month .arrow {
+          height: 44px;
+          min-width: 44px;
+          color: var(--accent);
+        }
+        .month button[data-a="month"] {
+          color: var(--ink);
+        }
+        .headline .tools button[data-a="adjNew"]:not(.primary) {
+          display: none;
+        }
+        .ledger {
+          display: flex;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 13px;
+        }
+        .monthGroup {
+          padding: 7px 16px 13px;
+        }
+        .calRow {
+          margin-bottom: 10px;
+          padding-bottom: 1px;
+        }
+        .calRow > button {
+          font-size: 17px;
+        }
+        .logNumbers {
+          font-size: clamp(11px, 3.1vw, 13px);
+          gap: 4px;
+        }
+        .logNumbers strong {
+          font-size: clamp(17px, 5.3vw, 24px);
+          letter-spacing: -0.5px;
+        }
+        .quantityTrack {
+          margin: 13px 0 8px;
+          height: 7px;
+        }
+        .batchRow {
+          grid-template-columns: 42px minmax(0, 1fr) auto 12px;
+          gap: 9px;
+          padding: 13px 13px 13px 14px;
+          min-height: 76px;
+        }
+        .batchRow + .batchRow::before {
+          left: 65px;
+        }
+        .batchRow .dateTile {
+          width: 42px;
+          height: 46px;
+        }
+        .batchBody,
+        .numCol {
+          gap: 3px;
+        }
+        .batchTitle {
+          gap: 5px;
+        }
+        .batchTitle .badge {
+          font-size: 11px;
+        }
+        .numCol {
+          max-width: 95px;
+        }
+        .batchTitle strong,
+        .numCol b {
+          font-size: 16px;
+        }
+        .batchBody > small,
+        .numCol small {
+          font-size: 13px;
+        }
+        .batches .batchRow + .batchRow::before {
+          left: 51px;
+        }
+        .productTotal {
+          padding: 14px;
+          gap: 6px 9px;
+        }
+        #toast {
+          bottom: calc(72px + env(safe-area-inset-bottom));
+        }
+        .readLine .split:first-child {
+          font-size: 15px;
+        }
+        .segment button {
+          font-size: 13px;
+        }
+        .panel {
+          padding: 16px;
+        }
+        .ph {
+          gap: 8px;
+        }
+        .panel .field {
+          background: var(--soft);
+        }
+        .btn,
+        .icon {
+          min-height: 40px;
+        }
+        .metric {
+          padding: 15px 12px;
+        }
+        .metric label {
+          font-size: 13px;
+        }
+        .metric small {
+          font-size: 12px;
+        }
+        .metric .big {
+          font-size: clamp(21px, 5.7vw, 28px);
+        }
+        .tile {
+          right: 7px;
+          top: 11px;
+        }
+        .stack {
+          gap: 13px;
+        }
+        .field input,
+        .form input,
+        .form select,
+        input,
+        select,
+        .line input,
+        .line select,
+        .step input,
+        .control input {
+          font-size: 16px !important;
+        }
+        .form label {
+          font-size: 13px;
+        }
+        .form input,
+        .form select,
+        .line input,
+        .line select,
+        .step input {
+          padding-inline: 7px;
+        }
+        .line select {
+          padding-inline: 3px;
+        }
+        .line {
+          grid-template-columns: 88px minmax(42px, 0.7fr) minmax(71px, 1fr) 36px;
+          gap: 7px;
+        }
+        .line .icon {
+          width: 36px;
+        }
+        .line .pname {
+          font-size: 15px;
+          font-weight: 550;
+        }
+        .line input,
+        .line select {
+          height: 44px;
+        }
+        dialog,
+        dialog.wide {
+          position: fixed;
+          inset: auto 0 0 0;
+          height: auto;
+          width: 100%;
+          max-width: 100%;
+          max-height: calc(100% - 12px);
+          margin: 0;
+          border: 0;
+          border-radius: 22px 22px 0 0;
+        }
+        .modal {
+          max-height: calc(100vh - 16px);
+          max-height: calc(var(--visible, 100dvh) - max(12px, env(safe-area-inset-top)));
+          min-height: 0;
+        }
+        dialog.reader .modal,
+        dialog.editor .modal {
+          height: calc(100vh - 16px);
+          height: calc(var(--visible, 100dvh) - max(12px, env(safe-area-inset-top)));
+        }
+        .modal .body {
+          min-height: 0;
+          flex: 1 1 auto;
+          overscroll-behavior: contain;
+          scroll-padding-block: 16px;
+          touch-action: pan-y pinch-zoom;
+        }
+        .modal > .split {
+          padding: 10px 16px;
+          min-height: 58px;
+        }
+        .reader .modal > .split {
+          padding: 5px 16px;
+        }
+        .reader .body {
+          padding: 7px 16px calc(28px + env(safe-area-inset-bottom));
+        }
+        .modal:has(.foot:empty) .body {
+          padding-bottom: calc(22px + env(safe-area-inset-bottom));
+        }
+        .foot .btn {
+          min-height: 44px;
+          font-size: 16px;
+        }
+        .foot {
+          gap: 7px;
+        }
+        .foot .btn.danger {
+          padding: 0 10px;
+          border: 0;
+        }
+        .foot.C .btn {
+          font-size: 15px;
+        }
+        .btn {
+          min-width: 0;
+        }
+        .picklist {
+          height: 144px;
+          max-height: 144px;
+          overscroll-behavior: contain;
+        }
+        .picklist .listbtn {
+          min-height: 46px;
+        }
+        .steps .step input {
+          padding: 0;
+          width: 42px;
+        }
+        .stockrow {
+          padding: 15px 0;
+        }
+        .info,
+        .warn {
+          font-size: 14px;
+        }
+        .inlineSelect {
+          flex-shrink: 1;
+          min-width: 0;
+        }
+        .logTools .icon,
+        .logTools .icon:hover {
+          color: var(--accent);
+        }
+        .pageNote {
+          padding: 0 5px;
+        }
+      }
+      @media (max-width: 375px) {
+        main.wrap {
+          padding-inline: 12px;
+        }
+        .monthGroup {
+          padding-inline: 13px;
+        }
+        .batchRow {
+          padding-inline: 10px;
+          gap: 7px;
+        }
+        .batchRow + .batchRow::before {
+          left: 59px;
+        }
+        .numCol small,
+        .batchBody > small,
+        .channelKey,
+        .productTotal small {
+          font-size: 12px;
+        }
+        .panel {
+          padding: 13px 11px;
+        }
+        .headline .tools .btn {
+          padding-inline: 11px;
+        }
+        .batchTitle strong,
+        .numCol b {
+          font-size: 15px;
+        }
+        .batchTitle .badge {
+          font-size: 10px;
+          padding-inline: 4px;
+        }
+        .form {
+          gap: 10px;
+        }
+        .line {
+          gap: 4px;
+        }
+        .reader .body {
+          padding-inline: 12px;
+        }
+        .readGroup {
+          padding-inline: 12px;
+        }
+        .headline h1 {
+          font-size: 28px;
+        }
+        .metric small {
+          font-size: 11px;
+        }
+        .metric {
+          padding: 12px 10px;
+        }
+      }
+      @media (max-height: 480px) and (max-width: 760px) {
+        .foot {
+          padding-block: 6px;
+        }
+        .modal > .split {
+          min-height: 44px;
+          padding-block: 3px;
+        }
+        .alert {
+          max-height: 58px;
+          overflow: auto;
+        }
+        .top {
+          height: 42px;
+        }
+        nav {
+          height: calc(51px + env(safe-area-inset-bottom));
+        }
+      }
+      :root {
+        --hair: 1px;
+      }
+      @media (min-resolution: 2dppx) {
+        :root {
+          --hair: 0.5px;
+        }
+      }
+      button {
+        transition: none;
+      }
+      .logNumbers span:last-child {
+        text-align: right;
+      }
+      .logNumbers span:nth-child(2) {
+        text-align: center;
+      }
+      .reader .modal > .split h2:focus {
+        outline: 0;
+      }
+      @media (max-width: 760px) {
+        .compactList {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .compactList .listbtn {
+          padding: 14px 1px;
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto 13px;
+          gap: 8px;
+          min-height: 70px;
+        }
+        .compactList .listbtn > span {
+          display: grid;
+          gap: 3px;
+        }
+        .compactList .listbtn > span:nth-child(2) {
+          text-align: right;
+        }
+        .compactList b {
+          font-size: 16px;
+          font-weight: 550;
+        }
+        .compactList small {
+          font-size: 13px;
+        }
+        .compactList .listbtn > svg {
+          color: var(--mut);
+        }
+        .panel:has(#prodQ) .ph,
+        .panel:has(#stockQ) .ph,
+        .panel:has(#adjQ) .ph {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 11px;
+        }
+        #prodFilter {
+          width: 100%;
+        }
+        #prodFilter .segment button {
+          flex: 1;
+          min-height: 34px;
+        }
+        .panel:has(#adjQ) .row.ph {
+          font-size: 13px;
+          gap: 5px;
+        }
+        .headline.hasMonth .tools .btn:not(.primary) {
+          display: inline-flex;
+          color: var(--accent);
+          background: none;
+          padding-inline: 6px;
+        }
+        .headline.hasMonth .tools .btn:not(.primary) svg {
+          display: none;
+        }
+        .chip {
+          min-height: 35px;
+        }
+        .numberJump {
+          display: block;
+          color: var(--accent);
+          font-size: 13px;
+          min-height: 36px;
+          white-space: normal;
+          overflow-wrap: anywhere;
+          text-align: left;
+        }
+        .field input[type="search"] {
+          height: 36px;
+        }
+        .foot .btn {
+          padding-inline: 10px;
+        }
+      }
+      .mobileUnits {
+        display: none;
+      }
+      @media (max-width: 760px) {
+        .mobileUnits {
+          display: block;
+          float: right;
+          font-weight: 400;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1397,17 +2643,17 @@
       <div class="wrap top split">
         <button class="brand" data-a="go" data-v="home">
           <svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true">
-            <rect width="40" height="40" rx="11" fill="#087861" />
+            <rect width="40" height="40" rx="11" fill="#007aff" />
             <path
               d="M9 25l11 6 11-6M9 20l11 6 11-6"
               fill="none"
-              stroke="#c9f2e6"
+              stroke="#cceaff"
               stroke-width="2.3"
               stroke-linecap="round"
               stroke-linejoin="round"
             />
             <path d="M8 14.8 20 8l12 6.8-12 6.8z" fill="#fff" />
-            <path d="m16 12 9 5" stroke="#087861" stroke-width="2" /></svg
+            <path d="m16 12 9 5" stroke="#007aff" stroke-width="2" /></svg
           >香烟进销簿
         </button>
         <nav></nav>
@@ -1735,7 +2981,7 @@
         S.products
           .map((p) => ({ p, q: sum(Object.values(S.log), (l) => sum(l[p.id] || [], (f) => f.qty)) }))
           .sort((a, b) => b.q - a.q);
-      let page = "home",
+      let page = "log",
         month = dates().at(-1) || today().slice(0, 7),
         metric = "net",
         logMode = "batch",
@@ -1791,6 +3037,7 @@
         if (d) {
           d.close();
           d.remove();
+          if (mobile.matches) $("main").scrollTop = d.savedScroll;
         }
       }
       function dismiss() {
@@ -1800,7 +3047,10 @@
       }
       function modal(title, body, foot = "", wide = false) {
         const d = document.createElement("dialog");
+        const main = $("main");
+        d.savedScroll = main.scrollTop;
         if (wide) d.className = "wide";
+        if (/^(新增|编辑|新建)/.test(title)) d.classList.add("editor");
         d.setAttribute("aria-label", title);
         d.innerHTML =
           '<div class="modal"><div class="split"><h2>' +
@@ -1818,6 +3068,7 @@
           dismiss();
         });
         d.showModal();
+        syncScreen();
         $(".body", d).scrollTop = 0;
         return d;
       }
@@ -1846,7 +3097,7 @@
             (41 + i * 3) +
             '"/>';
         return (
-          '<svg class="land" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#9bead2" opacity=".30" stroke-width=".65">' +
+          '<svg class="land" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#a1ddff" opacity=".30" stroke-width=".65">' +
           lines +
           "</g></svg>"
         );
@@ -1874,8 +3125,8 @@
         "</small></button>";
       const numBig = (n, unit) => '<div class="big">' + fmt(n) + "<em>" + unit + "</em></div>";
       const pages = {
-        home: ["经营概览", "home"],
         log: ["开烟记录", "box"],
+        home: ["经营概览", "chart"],
         adj: ["特殊处置", "swap"],
         stock: ["库存盘点", "stock"],
         prod: ["烟品目录", "book"],
@@ -1889,7 +3140,35 @@
         "</button>" +
         ib("shift", "right", "下个月", "1", "arrow") +
         "</div>";
+      const mobile = matchMedia("(max-width:760px)");
+      function layout() {
+        const tabs = $("nav");
+        if (mobile.matches) {
+          if (tabs.parentElement !== document.body) $("#app").after(tabs);
+        } else if (tabs.parentElement === document.body) $("#actions").before(tabs);
+      }
+      function syncScreen() {
+        const vv = window.visualViewport;
+        if (!vv || !mobile.matches || vv.scale > 1.01) return;
+        const shrink = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+        const d = topSheet();
+        if (d) {
+          d.style.setProperty("--visible", Math.round(vv.height) + "px");
+          d.style.bottom = shrink > 65 ? Math.round(shrink) + "px" : "0px";
+        }
+      }
+      mobile.addEventListener("change", () => {
+        layout();
+        for (const d of sheets()) {
+          d.style.removeProperty("bottom");
+          d.style.removeProperty("--visible");
+        }
+        syncScreen();
+      });
+      window.visualViewport?.addEventListener("resize", syncScreen);
       function header() {
+        layout();
+        $("meta[name=theme-color]").content = theme === "dark" ? "#000000" : "#f2f2f7";
         document.documentElement.classList.toggle("dark", theme === "dark");
         $("nav").innerHTML = Object.entries(pages)
           .map(
@@ -1932,22 +3211,30 @@
               : "";
         $("#app").innerHTML =
           (notice ? '<div class="warn">' + notice + "</div>" : "") +
-          '<div class="headline split"><div class="row"><h1>' +
+          '<div class="headline split ' +
+          (["home", "adj"].includes(page) ? "hasMonth" : "") +
+          '"><div class="row"><h1>' +
           (page === "home" ? "月度概览" : pages[page][0]) +
           "</h1>" +
-          (["prod", "stock"].includes(page) ? "" : monthBar()) +
+          (["prod", "stock", "log"].includes(page) ? "" : monthBar()) +
           '</div><div class="tools">' +
           options[page] +
           "</div></div>" +
           { home, log: logs, prod: products, adj: adjustments, stock: stocks }[page](s);
         if (page === "home") drawChart();
+        if (page === "log") $("#logQ").value = logQuery;
       }
       function go(p, m = month) {
         while (topSheet()) closeSheet();
+        if (p !== page || m !== month) {
+          logQuery = "";
+          searchOpen = false;
+        }
         page = p;
         month = m;
         filter = "all";
         render();
+        $("main").scrollTop = 0;
         window.scrollTo(0, 0);
       }
       const metrics = { net: "预估毛利", q: "开烟量", c: "进货成本" };
@@ -2034,7 +3321,7 @@
           money(s[k + "c"]) +
           "</b></div>";
         return (
-          '<div class="donut"><svg viewBox="0 0 140 140" width="100%" height="100%"><g fill="none" stroke-width="15" transform="rotate(-90 70 70)"><circle cx="70" cy="70" r="60" stroke="var(--orange)"/><circle cx="70" cy="70" r="60" stroke="#11967a" pathLength="100" stroke-dasharray="' +
+          '<div class="donut"><svg viewBox="0 0 140 140" width="100%" height="100%"><g fill="none" stroke-width="15" transform="rotate(-90 70 70)"><circle cx="70" cy="70" r="60" stroke="var(--orange)"/><circle cx="70" cy="70" r="60" stroke="#007aff" pathLength="100" stroke-dasharray="' +
           (s.t * 100) / s.q +
           ' 100"/>' +
           (s.t && s.d
@@ -2094,7 +3381,7 @@
           H +
           '" width="100%" height="100%" aria-label="月度' +
           metrics[metric] +
-          '趋势"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#20ae8c" stop-opacity=".21"/><stop offset="1" stop-color="#20ae8c" stop-opacity=".01"/></linearGradient></defs>';
+          '趋势"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#007aff" stop-opacity=".21"/><stop offset="1" stop-color="#007aff" stop-opacity=".01"/></linearGradient></defs>';
         const text = (x, y, str, anchor = "middle") =>
           '<text class="charttxt" x="' + x + '" y="' + y + '" text-anchor="' + anchor + '">' + str + "</text>";
         for (let i = 0; i <= Math.round((hi - lo) / step); i++) {
@@ -2197,7 +3484,13 @@
         }
         el.onpointerleave = () => ($(".tip", el).hidden = true);
       }
-      window.addEventListener("resize", drawChart);
+      let lastWidth = innerWidth;
+      window.addEventListener("resize", () => {
+        if (innerWidth !== lastWidth) {
+          lastWidth = innerWidth;
+          requestAnimationFrame(drawChart);
+        }
+      });
       const th = (s, c = "") => '<th class="' + c + '">' + s + "</th>",
         td = (s, c = "") => '<td class="' + c + '">' + s + "</td>";
       const table = (head, body) =>
@@ -2212,40 +3505,275 @@
       const tag = (s, c = "green") => '<span class="badge ' + c + '">' + s + "</span>";
       const channel = (r) =>
         r.t && r.d ? tag("双渠道", "blue") : r.d ? tag("烟贩", "gold") : r.t ? tag("烟草局") : "—";
+      // 开烟账页和只读详情。历史记录只有在明确选择编辑后才会进入表单。
+      let logQuery = "",
+        searchOpen = false;
+      const splitBar = (t, d, max = t + d) =>
+        '<div class="quantityTrack" aria-hidden="true"><i style="width:' +
+        (100 * t) / (max || 1) +
+        '%"></i><i style="width:' +
+        (100 * d) / (max || 1) +
+        '%"></i></div>';
+      const channelKey = (s) =>
+        '<div class="split channelKey"><span><i class="dot"></i>烟草局 <b>' +
+        s.t +
+        ' 条</b></span><span><i class="dot d"></i>烟贩 <b>' +
+        s.d +
+        " 条</b></span></div>";
+      function logSum(s) {
+        return (
+          '<section class="monthGroup"><div class="split calRow"><button data-a="month">' +
+          nice(month) +
+          icon("right", 15) +
+          "</button><div>" +
+          ib("shift", "left", "上个月", "-1") +
+          ib("shift", "right", "下个月", "1") +
+          "</div></div>" +
+          '<button class="logNumbers" data-a="detail" aria-label="查看本月经营明细"><span>开烟量（条）<strong>' +
+          fmt(s.q) +
+          "</strong></span><span>进货成本（元）<strong>" +
+          amt(s.c) +
+          '</strong></span><span>预估毛利（元）<strong class="' +
+          color(s.net) +
+          '">' +
+          amt(s.net) +
+          "</strong></span></button>" +
+          splitBar(s.t, s.d) +
+          channelKey(s) +
+          "</section>"
+        );
+      }
+      function logSwitch() {
+        return segment(
+          "logMode",
+          { batch: "按批次 · " + batches(month).length, prod: "按烟品 · " + stats(month).rows.length },
+          logMode,
+        );
+      }
+      function logs(s) {
+        return (
+          '<div class="ledger">' +
+          logSum(s) +
+          '<div class="split logTools"><div id="logSwitch">' +
+          logSwitch() +
+          "</div>" +
+          ib("findLog", searchOpen ? "close" : "search", searchOpen ? "关闭搜索" : "搜索记录") +
+          '</div><div id="logSearch" ' +
+          (searchOpen ? "" : "hidden") +
+          ">" +
+          search("logQ", "搜索烟名、批次备注或日期") +
+          '</div><div id="records">' +
+          logRecords() +
+          "</div></div>"
+        );
+      }
+      function logRecords() {
+        return logMode === "batch" ? batchTable(logQuery) : productTotals(logQuery);
+      }
       function batchTable(q = "", limit = Infinity) {
         const list = batches(month)
           .map((b, i) => ({ ...b, i: i + 1, s: stats(month, b.id) }))
           .reverse()
-          .filter((b) => match(q, b.note, b.date, md(b.date), ...b.s.rows.map((r) => r.p.name)))
+          .filter((b) =>
+            match(q, b.note, b.date, md(b.date), "第" + b.i + "批", ...b.s.rows.map((r) => r.p.name)),
+          )
           .slice(0, limit);
         if (!list.length)
           return empty(
             q ? "没有匹配的批次" : "本月还没有开烟批次",
-            q ? "" : btn("batchNew", "新增开烟", "plus", "small"),
+            q ? link("findLog", "清除搜索", "", false) : btn("batchNew", "新增开烟", "plus", "small"),
           );
-        const more = limit === Infinity;
-        return table(
-          th("日期") +
-            th("批次备注") +
-            th("渠道") +
-            th("条数", "ar") +
-            th("进货成本", "ar") +
-            (more ? th("预估毛利", "ar hideM") : "") +
-            th("", "chev"),
+        return (
+          '<div class="insetList">' +
           list
-            .map((b) =>
-              tr(
-                "batch",
-                b.id,
-                td(md(b.date)) +
-                  td(esc(b.note || "第 " + b.i + " 批"), "clip") +
-                  td(channel(b.s)) +
-                  td(b.s.q, "ar") +
-                  td(money(b.s.c), "ar") +
-                  (more ? td(sign(b.s.profit), "ar hideM") : ""),
-              ),
+            .map((b) => {
+              const s = b.s,
+                label = b.note || "第 " + b.i + " 批开烟",
+                dt = b.date
+                  ? "<small>" + Number(b.date.slice(5, 7)) + "月</small><b>" + b.date.slice(-2) + "</b>"
+                  : "未填";
+              return (
+                '<button class="batchRow"' +
+                act("batch", b.id) +
+                '><span class="dateTile">' +
+                dt +
+                "</span>" +
+                '<span class="batchBody"><span class="batchTitle"><strong>' +
+                esc(label) +
+                "</strong>" +
+                channel(s) +
+                "</span><small>" +
+                (b.note ? "第 " + b.i + " 批 · " : "") +
+                s.rows.length +
+                " 款" +
+                (s.rows.length ? " · " + esc(s.rows.map((r) => r.p.name).join("、")) : "") +
+                "</small></span>" +
+                '<span class="numCol"><b>' +
+                fmt(s.q) +
+                " 条</b><small>" +
+                money(s.c) +
+                "</small></span>" +
+                icon("right", 16) +
+                "</button>"
+              );
+            })
+            .join("") +
+          "</div>"
+        );
+      }
+      function productTotals(q) {
+        const all = stats(month).rows,
+          rows = all.filter((r) =>
+            match(
+              q,
+              r.p.name,
+              r.p.note,
+              ...batches(month)
+                .filter((b) => r.fs.some((f) => f.b === b.id))
+                .flatMap((b) => [b.note, b.date, md(b.date)]),
+            ),
+          );
+        if (!rows.length) return empty(q ? "没有匹配的烟品" : "本月还没有开烟记录");
+        return (
+          '<div class="insetList">' +
+          rows
+            .map(
+              (r) =>
+                '<button class="productTotal"' +
+                act("productLog", r.p.id) +
+                '><span class="split"><strong>' +
+                esc(r.p.name) +
+                "</strong><b>" +
+                r.q +
+                " 条</b></span>" +
+                splitBar(r.t, r.d, all[0].q) +
+                '<span class="split"><small><i class="dot"></i>烟草局 ' +
+                r.t +
+                ' 条　<i class="dot d"></i>烟贩 ' +
+                r.d +
+                " 条</small><small>" +
+                money(r.c) +
+                "</small></span>" +
+                icon("right", 16) +
+                "</button>",
             )
-            .join(""),
+            .join("") +
+          "</div>"
+        );
+      }
+      function batchDetail(id, m = month) {
+        const list = batches(m),
+          idx = list.findIndex((b) => b.id === id),
+          b = list[idx];
+        if (!b) return error("没有找到这笔记录。");
+        const s = stats(m, id);
+        const rows = s.rows
+          .flatMap((r) =>
+            r.fs.map(
+              (f) =>
+                '<div class="readLine"><div class="split"><strong>' +
+                esc(r.p.name) +
+                "</strong><b>" +
+                money(cents(f.price) * f.qty) +
+                '</b></div><div class="split sub">' +
+                (f.src === "t" ? tag("烟草局") : tag("烟贩", "gold")) +
+                "<span>" +
+                f.qty +
+                " 条 × " +
+                money(cents(f.price)) +
+                " / 条</span></div></div>",
+            ),
+          )
+          .join("");
+        const d = modal(
+          "批次详情",
+          '<div class="detailHead"><div class="sub">' +
+            (b.date || nice(m)) +
+            " · 第 " +
+            (idx + 1) +
+            " 批</div><h2>" +
+            esc(b.note || "未填备注") +
+            "</h2></div>" +
+            '<section class="detailTotals"><span>进货数量<b>' +
+            s.q +
+            " 条</b></span><span>进货成本<b>" +
+            money(s.c) +
+            "</b></span></section>" +
+            '<div class="sectionLabel">开烟明细 · ' +
+            s.rows.length +
+            ' 款</div><div class="readGroup">' +
+            (rows || empty("本批还没有明细")) +
+            "</div>" +
+            '<div class="sectionLabel">本批估算</div><div class="readGroup">' +
+            kv("按红旗售价估算", money(s.v)) +
+            kv("预估毛利", sign(s.profit)) +
+            '</div><p class="note">按进货量估算，未计入特殊处置和未售库存。</p>',
+        );
+        d.classList.add("reader");
+        d.batch = { id, m };
+        $(".modal>.split", d).innerHTML =
+          '<button class="readerBack" data-a="close">' +
+          icon("left", 20) +
+          '返回</button><h2>批次详情</h2><button class="readerEdit" data-a="editBatch">编辑</button>';
+        const heading = $("h2", d);
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+      }
+      function adjDetail(id, m) {
+        const r = adjs(m).find((x) => x.id === id);
+        if (!r) return;
+        const p = P(r.pid);
+        modal(
+          "处置详情",
+          "<h2>" +
+            esc(p.name) +
+            "</h2>" +
+            kv("日期", esc(r.date || nice(m))) +
+            kv("条数", r.qty + " 条") +
+            kv("按红旗价计算", money(r.qty * sell(p))) +
+            kv("实际抵换总额", money(cents(r.amount))) +
+            kv("每条实际抵换", r.qty ? money(Math.round(cents(r.amount) / r.qty)) : "—") +
+            kv("毛利影响", sign(delta(r))) +
+            kv("备注", esc(r.note || "—")),
+          btn("editAdj", "编辑", "edit", "", id + "|" + m),
+        );
+      }
+      function prodDetail(id) {
+        const p = P(id);
+        modal(
+          "烟品详情",
+          '<div class="stack"><div class="split"><h2>' +
+            esc(p.name) +
+            "</h2>" +
+            tag(esc(p.status)) +
+            "</div><div>" +
+            kv("烟草批发价", money(cents(p.cost)) + " / 条") +
+            kv("烟贩进货价", p.cost2 ? money(cents(p.cost2)) + " / 条" : "—") +
+            kv("建议零售价", money(cents(p.retail)) + " / 包") +
+            kv("红旗售价", money(sell(p)) + " / 条") +
+            kv("每条预估毛利（烟草局）", sign(sell(p) - cents(p.cost))) +
+            (p.cost2 ? kv("每条预估毛利（烟贩）", sign(sell(p) - cents(p.cost2))) : "") +
+            kv("备注", esc(p.note || "—")) +
+            "</div></div>",
+          btn("editProduct", "编辑", "edit", "", id),
+        );
+      }
+
+      function compactRow(a, v, name, description, right, extra) {
+        return (
+          '<button class="listbtn"' +
+          act(a, v) +
+          "><span><b>" +
+          name +
+          "</b><small>" +
+          description +
+          "</small></span><span><b>" +
+          right +
+          "</b><small>" +
+          extra +
+          "</small></span>" +
+          icon("right", 16) +
+          "</button>"
         );
       }
       function byProduct(m, q = "") {
@@ -2274,24 +3802,27 @@
             )
           : empty("没有匹配的烟品");
       }
-      function logs(s) {
-        return (
-          panel(
-            "本月 " + batches(month).length + " 批 · " + s.q + " 条",
-            link("detail", "成本 " + money(s.c)),
-            '<div class="ph split">' +
-              segment("logMode", { batch: "按批次", prod: "按烟品" }, logMode) +
-              search("logQ", "搜索烟品、日期或批次备注") +
-              '</div><div id="records">' +
-              (logMode === "batch" ? batchTable() : byProduct(month)) +
-              "</div>",
-          ) + '<p class="note pageNote">点击记录查看明细。批次毛利按当前红旗价估算，未计特殊处置。</p>'
-        );
-      }
       function adjRows(m, q = "") {
         const arr = [...adjs(m)]
           .sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.id - a.id)
           .filter((r) => match(q, r.note, P(r.pid).name, r.date, md(r.date)));
+        if (mobile.matches && arr.length)
+          return (
+            '<div class="compactList">' +
+            arr
+              .map((r) =>
+                compactRow(
+                  "adjEdit",
+                  r.id + "|" + m,
+                  esc(P(r.pid).name),
+                  md(r.date) + " · " + r.qty + " 条" + (r.note ? " · " + esc(r.note) : ""),
+                  sign(delta(r)),
+                  "抵换 " + money(cents(r.amount)),
+                ),
+              )
+              .join("") +
+            "</div>"
+          );
         return arr.length
           ? table(
               th("日期") +
@@ -2340,6 +3871,27 @@
         let list = ranking().filter(
           ({ p }) => (filter === "all" || filter === p.status) && match(q, p.name, p.note),
         );
+        if (mobile.matches && list.length)
+          return (
+            '<div class="compactList">' +
+            list
+              .map(({ p }) =>
+                compactRow(
+                  "prodEdit",
+                  p.id,
+                  esc(p.name) + (p.status === "在售" ? "" : " " + tag(esc(p.status), "gold")),
+                  "烟草 " +
+                    fmt(p.cost) +
+                    " · 烟贩 " +
+                    (p.cost2 ? fmt(p.cost2) : "—") +
+                    (p.note ? "<br>" + esc(p.note) : ""),
+                  money(sell(p)) + (p.actual ? "" : "*"),
+                  "红旗 / 条",
+                ),
+              )
+              .join("") +
+            "</div>"
+          );
         return list.length
           ? table(
               th("烟品名称") +
@@ -2777,7 +4329,8 @@
           }
         };
       }
-      function batchForm(id = null) {
+      function batchForm(id = null, selectedMonth = month) {
+        const month = selectedMonth;
         const editing = id !== null,
           old = editing ? batches(month).find((b) => b.id === id) : null;
         let lines = editing
@@ -2800,7 +4353,7 @@
               '</div><div class="split">' +
               search("find", "输入烟名或规格") +
               link("quick", "新增烟品", "", false) +
-              '</div><div id="choices" class="picklist"></div><div class="split"><h3>本批明细</h3><small>数量为条，进价为元 / 条</small></div><div id="lines"></div><div class="info" id="estimate"></div><label class="note"><input type="checkbox" id="sync" style="width:16px;height:16px;vertical-align:middle"> 将本批烟草进价设为今后默认价。烟贩价随最新一笔进货同步。</label></div>',
+              '</div><div><div id="choices" class="picklist"></div><button type="button" hidden class="numberJump" id="jumpLine" data-a="lineJump"></button></div><div class="split"><h3>本批明细</h3><small>数量为条，进价为元 / 条</small></div><div id="lines"></div><div class="info" id="estimate"></div><label class="note"><input type="checkbox" id="sync" style="width:16px;height:16px;vertical-align:middle"> 将本批烟草进价设为今后默认价。烟贩价随最新一笔进货同步。</label></div>',
             (editing ? delBtn : "") + cancel + btn("save", "保存批次", "", "primary"),
             true,
           );
@@ -2848,11 +4401,11 @@
                     i +
                     '"><div class="pname">' +
                     esc(P(f.pid).name) +
-                    '</div><select data-k="src" aria-label="进货渠道"><option value="t">烟草局</option><option value="d" ' +
+                    '<small class="mobileUnits">条数 × 单价</small></div><select data-k="src" aria-label="进货渠道"><option value="t">烟草局</option><option value="d" ' +
                     (f.src === "d" ? "selected" : "") +
-                    '>烟贩</option></select><input data-k="qty" inputmode="numeric" aria-label="条数" value="' +
+                    '>烟贩</option></select><input placeholder="条数" data-k="qty" inputmode="numeric" aria-label="条数" value="' +
                     esc(f.qty) +
-                    '"><input data-k="price" inputmode="decimal" aria-label="进货单价" value="' +
+                    '"><input placeholder="进价" data-k="price" inputmode="decimal" aria-label="进货单价" value="' +
                     esc(f.price) +
                     '">' +
                     ib("removeLine", "close", "移除该行", i) +
@@ -2872,9 +4425,16 @@
           d.dataset.dirty = "1";
           refreshLines();
           const input = $('[data-i="' + i + '"] [data-k="qty"]');
-          input.focus();
-          input.select();
-          input.scrollIntoView({ block: "nearest" });
+          if (!mobile.matches) {
+            input.focus({ preventScroll: true });
+            input.select();
+            input.scrollIntoView({ block: "nearest" });
+          } else {
+            const box = $("#jumpLine", d);
+            box.hidden = false;
+            box.dataset.v = i;
+            box.textContent = "已选 " + p.name + " · 查看并修改数量 ›";
+          }
         };
         d.quick = () =>
           productForm("", val("find"), (pid) => {
@@ -2882,7 +4442,19 @@
             d.choices();
             d.add(pid);
           });
+        d.jump = (i) => {
+          const row = $('[data-i="' + i + '"]', d);
+          if (!row) return;
+          const container = $(".body", d);
+          container.scrollTop += row.getBoundingClientRect().top - container.getBoundingClientRect().top - 12;
+          const input = $("[data-k=qty]", row);
+          input.focus({ preventScroll: true });
+          input.select();
+        };
         d.removeLine = (i) => {
+          if (editing && !confirm("从本批移除「" + P(lines[i].pid).name + "」的这行记录吗？保存批次后生效。"))
+            return;
+          $("#jumpLine", d).hidden = true;
           lines.splice(i, 1);
           d.dataset.dirty = "1";
           refreshLines();
@@ -2903,8 +4475,14 @@
         };
         d.choices();
         refreshLines();
-        if (editing && lines.length) {
-          $(".body", d).scrollTop = $("#lines", d).offsetTop - $(".body", d).offsetTop - 60;
+        if (editing) {
+          const stack = $(".stack", d),
+            head = $("#lines", d).previousElementSibling;
+          const first = stack.children[2];
+          stack.insertBefore(head, first);
+          stack.insertBefore($("#lines", d), first);
+          stack.insertBefore($("#estimate", d), first);
+          $(".body", d).scrollTop = 0;
         }
         function clear(data) {
           if (!editing) return;
@@ -2915,6 +4493,10 @@
           }
         }
         d.save = () => {
+          if (editing && !d.dataset.dirty) {
+            dismiss();
+            return;
+          }
           const date = getDate(month),
             note = val("note"),
             sync = $("#sync").checked;
@@ -2956,7 +4538,7 @@
               }
             }
           }, "批次已保存");
-          closeSheet();
+          while (topSheet()) closeSheet();
         };
         d.removeRecord = () => {
           if (
@@ -2967,7 +4549,7 @@
             )
           ) {
             commit(clear, "批次已删除");
-            closeSheet();
+            while (topSheet()) closeSheet();
           }
         };
       }
@@ -3354,7 +4936,7 @@
             localStorage.removeItem(DRAFT);
           } catch {}
           stockId = null;
-          go("home", dates().at(-1) || today().slice(0, 7));
+          go("log", dates().at(-1) || today().slice(0, 7));
         };
       }
       $("#file").addEventListener("change", async (e) => {
@@ -3417,7 +4999,10 @@
           }
           const fn = {
             prodQ: productList,
-            logQ: (q) => (logMode === "batch" ? batchTable(q) : byProduct(month, q)),
+            logQ: (q) => {
+              logQuery = q;
+              return logRecords();
+            },
             adjQ: (q) => adjRows(month, q),
             stockQ: stockTable,
           }[t.id];
@@ -3497,18 +5082,37 @@
               batchForm();
               break;
             case "batch":
-              batchForm(+v);
+              batchDetail(+v);
               break;
+            case "editBatch":
+              batchForm(d.batch.id, d.batch.m);
+              break;
+            case "findLog": {
+              searchOpen = !searchOpen;
+              $("#logSearch").hidden = !searchOpen;
+              $(".logTools .icon").outerHTML = ib(
+                "findLog",
+                searchOpen ? "close" : "search",
+                searchOpen ? "关闭搜索" : "搜索记录",
+              );
+              if (searchOpen) $("#logQ").focus({ preventScroll: true });
+              else {
+                logQuery = "";
+                $("#logQ").value = "";
+                $("#records").innerHTML = logRecords();
+              }
+              break;
+            }
             case "jumpBatch":
-              go("log", m);
-              batchForm(+k);
+              batchDetail(+k, m);
               break;
             case "productLog":
               productLog(k, m || month);
               break;
             case "logMode":
               logMode = v;
-              render();
+              $("#logSwitch").innerHTML = logSwitch();
+              $("#records").innerHTML = logRecords();
               break;
             case "source":
               d.source(v);
@@ -3518,6 +5122,9 @@
               break;
             case "quick":
               d.quick();
+              break;
+            case "lineJump":
+              d.jump(+v);
               break;
             case "removeLine":
               d.removeLine(+v);
@@ -3538,6 +5145,10 @@
               productForm("", $("#prodQ")?.value || "");
               break;
             case "prodEdit":
+              prodDetail(v);
+              break;
+            case "editProduct":
+              closeSheet();
               productForm(v);
               break;
             case "filter":
@@ -3553,6 +5164,10 @@
               adjForm();
               break;
             case "adjEdit":
+              adjDetail(+k, m);
+              break;
+            case "editAdj":
+              closeSheet();
               adjForm(+k, m);
               break;
             case "stockNew":
